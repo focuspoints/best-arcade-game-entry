@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON BLOOM</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #04050d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "SF Mono", "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, monospace;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #arena-shell {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 50%, #0b1026 0%, #04050d 72%);
+    }
+
+    #arena-canvas {
+      display: block;
+      width: min(100vw, calc(100vh * 1.6));
+      height: min(100vh, calc(100vw / 1.6));
+      max-width: 100vw;
+      max-height: 100vh;
+      cursor: none;
+      box-shadow: 0 0 60px rgba(0, 240, 255, 0.14);
+      background: #050713;
+    }
+  </style>
+</head>
+<body>
+  <main id="arena-shell">
+    <canvas id="arena-canvas" width="1280" height="800" aria-label="NEON BLOOM arcade arena"></canvas>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
